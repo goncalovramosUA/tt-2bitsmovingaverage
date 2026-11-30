@@ -4,7 +4,7 @@ project:
   title: "2bits_MovingAverage" # Project title
   author: "Gonçalo Ramos" # Your name
   discord: "GongosR" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description: "4 Moving Average of 2 Inputs (2 bits)" # One line description of what your project does
+  description: "4 Moving Average of an Input with 2 bits" # One line description of what your project does
   language: "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz: 1 # Clock frequency in Hz (or 0 if not applicable)
 
@@ -15,8 +15,8 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
+  ui[0]: "IN0 (LSB)"
+  ui[1]: "IN1 (MSB)"
   ui[2]: ""
   ui[3]: ""
   ui[4]: ""
