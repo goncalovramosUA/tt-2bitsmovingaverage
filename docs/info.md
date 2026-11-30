@@ -14,7 +14,7 @@ This circuit implements a 4-sample moving average filter for 2-bit input samples
 ## How to test
 
 1. Set the input switches `IN[0]` (LSB) and `IN[1]` (MSB) to represent a 2-bit number between 0 and 3 (00, 01, 10, 11 in binary).
-2. Press the `Step` button (clk) once per sample in manual clock mode (or set the clock frequency to `1 Hz` so you have enough time to observe the changes) to shift each sample into the register chain. The decimal point on the 7-segment display toggles on and off with each clock pulse to confirm that a new sample was captured.
+2. Press the Step button (clk) once per sample in manual clock mode (or set the clock frequency to `1 Hz` so you have enough time to observe the changes) to shift each sample into the register chain. The decimal point on the 7-segment display toggles on and off with each clock pulse to confirm that a new sample was captured.
 3. Observe the 7-segment display:
    - Starting with all registers cleared, set the input to '3' (IN[1:0] = 11) and pulse the clock 4 times. The display will update on each clock edge as follows:
      - First Pulse:  samples = [3, 0, 0, 0], the sum is 3, displaying floor(3/4) = `0`
